@@ -1,0 +1,5 @@
+bin/
+*.class
+build.server.bat
+GameServer.jar
+MatchmakingService.jar
